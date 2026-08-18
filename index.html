@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="loading.css">
+<style>
+  /* Button styling */
+  .init-button {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: #000;
+    border: 4px solid #fff;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+    z-index: 1000;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+
+  .init-button:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+
+  .init-button.visible {
+    display: flex;
+  }
+</style>
+</head>
+<body>
+
+  <h1>Template</h1>
+  
+  <div class="loader-container">
+    <div class="loader"></div>
+    <p>Loading</p>
+    <p>...</p>
+  </div>
+
+  <!-- Button erscheint nach 20 Sekunden -->
+  <a href="guessingGame.html" class="init-button" id="initButton">
+    Initiate Hacking
+  </a>
+
+  <script>
+    // Button nach 20 Sekunden anzeigen
+    setTimeout(function() {
+      document.getElementById('initButton').classList.add('visible');
+    }, 20000);
+  </script>
+
+</body>
+</html>

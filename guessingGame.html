@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="guessingGame.css">
+  <title>Guessing Game</title>
+</head>
+<body>
+  <div class="game-container">
+    <h1>Hacking Game</h1>
+    
+    <!-- Geheime Felder mit Sternchen -->
+    <div class="secret-fields" id="secretFields">
+      <!-- Wird dynamisch durch JavaScript gefüllt -->
+    </div>
+
+    <!-- Eingabezeile für das Ratewort -->
+    <input 
+      type="text" 
+      id="guessInput" 
+      class="guess-input" 
+      placeholder="Enter a word to guess"
+    >
+    
+    <!-- Submit Button -->
+    <button id="submitBtn" class="submit-button">Submit</button>
+
+    <!-- Success Button (wird nach erfolgreichem Durchlaufen angezeigt) -->
+    <a href="secret.html" id="successButton" class="success-button hidden">
+      Hacking Succesful
+    </a>
+  </div>
+
+  <script src="guessingGame.js"></script>
+</body>
+</html>

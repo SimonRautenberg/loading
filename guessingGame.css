@@ -1,0 +1,161 @@
+/* Dark Theme für das Ratespiel */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+  font-family: 'Courier New', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.game-container {
+  background-color: #2d2d2d;
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  padding: 40px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 0 20px rgba(200, 200, 200, 0.3);
+}
+
+h1 {
+  text-align: center;
+  color: #ffffff;
+  font-size: 2.5em;
+  margin-bottom: 40px;
+  text-shadow: 0 0 10px rgba(200, 200, 200, 0.5);
+}
+
+/* Geheime Felder mit Sternchen */
+.secret-fields {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.secret-field {
+  width: 50px;
+  height: 50px;
+  background-color: #1a1a1a;
+  border: 2px solid #ffffff;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 0 0 5px rgba(200, 200, 200, 0.7);
+}
+
+/* Eingabezeile */
+.guess-input {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto 15px auto;
+  padding: 12px 20px;
+  font-size: 1.1em;
+  background-color: #1a1a1a;
+  border: 2px solid #cccccc;
+  border-radius: 5px;
+  color: #ffffff;
+  font-family: 'Courier New', monospace;
+  text-align: center;
+}
+
+.guess-input::placeholder {
+  color: #999999;
+}
+
+.guess-input:focus {
+  outline: none;
+  box-shadow: 0 0 10px rgba(200, 200, 200, 0.6);
+}
+
+/* Submit Button */
+.submit-button {
+  display: block;
+  margin: 0 auto 30px auto;
+  padding: 12px 30px;
+  font-size: 1.1em;
+  background-color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #dddddd;
+  box-shadow: 0 0 15px rgba(200, 200, 200, 0.8);
+  transform: scale(1.05);
+}
+
+.submit-button:active {
+  transform: scale(0.95);
+}
+
+/* Success Button */
+.success-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(26, 26, 26, 0.95);
+  font-size: 3em;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+  z-index: 2000;
+  text-shadow: 0 0 20px rgba(200, 200, 200, 0.8);
+  transition: all 0.5s ease;
+  cursor: pointer;
+  border: 5px solid #ffffff;
+}
+
+.success-button:hover {
+  background-color: rgba(26, 26, 26, 0.98);
+  box-shadow: 0 0 30px rgba(200, 200, 200, 1);
+}
+
+.success-button.hidden {
+  display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .game-container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.8em;
+  }
+
+  .secret-field {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2em;
+  }
+
+  .success-button {
+    font-size: 1.5em;
+  }
+}
